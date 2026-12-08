@@ -1,0 +1,7 @@
+{
+  "FedAvg (no DP)": 5.782641488744797,
+  "FedAvg + DP (noise=0.3, eps~255)": 5.916514840379815,
+  "FedAvg + DP (noise=0.5, eps~113)": 6.337112737470774,
+  "FedAvg + DP (noise=1.0, eps~41)": 8.27641566794224,
+  "Centralised GBM (no privacy)": 4.902816522629938
+}

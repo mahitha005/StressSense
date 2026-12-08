@@ -1,0 +1,50 @@
+{
+  "model": {
+    "mae": 4.902816522629938,
+    "rmse": 6.231725588025534,
+    "spike_precision": 0.8112244897959183,
+    "spike_recall": 0.8548387096774194
+  },
+  "baseline_persistence": {
+    "mae": 7.47256335282651,
+    "rmse": 10.113022359688689,
+    "spike_precision": 0.6344086021505376,
+    "spike_recall": 0.6344086021505376
+  },
+  "per_horizon": {
+    "1": {
+      "mae": 4.304309850735901,
+      "rmse": 5.426660278878829,
+      "spike_precision": 0.8059701492537313,
+      "spike_recall": 0.8709677419354839
+    },
+    "2": {
+      "mae": 4.891071145715897,
+      "rmse": 6.2360705041431395,
+      "spike_precision": 0.8153846153846154,
+      "spike_recall": 0.8548387096774194
+    },
+    "3": {
+      "mae": 5.513068571438016,
+      "rmse": 6.940172497737446,
+      "spike_precision": 0.8125,
+      "spike_recall": 0.8387096774193549
+    }
+  },
+  "feature_importance": {
+    "Days until next exam": 0.6619967701328898,
+    "Today's stress level": 0.18960090264736412,
+    "Deadlines clustered around that day": 0.05283379237151896,
+    "Weekly average stress": 0.05019764479579244,
+    "Weekend": 0.008126220091271385,
+    "3-day stress trend": 0.00699572447738652,
+    "Yesterday's stress": 0.006434071261261673,
+    "Stress 2 days ago": 0.005858192549505445,
+    "Recent sleep (3-day avg)": 0.005488683126727653,
+    "Assignment due that day": 0.004642836169415008,
+    "How far ahead": 0.003691914221931214,
+    "Last night's sleep": 0.00186195167625916,
+    "Screen time": 0.0017757620049423152,
+    "Exam that day": 0.0004955344737341816
+  }
+}
